@@ -1,0 +1,16 @@
+{
+  "name": "electron-shell-app",
+  "version": "0.1.0",
+  "description": "Electron app with single-instance lock, secure IPC, tray, config persistence, and renderer shell with navigation.",
+  "main": "main/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.2.0"
+  }
+}
