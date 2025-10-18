@@ -1,0 +1,37 @@
+# Node
+node_modules/
+.npm/
+.pnpm-store/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+/*.code-workspace
+
+# Build output
+/dist/
+/build/
+/out/
+
+# Electron
+*.asar
+
+# Misc
+.env
+.env.*
+.cache/
+coverage/
